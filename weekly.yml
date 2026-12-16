@@ -1,0 +1,54 @@
+name: Weekly data
+
+on:
+  schedule:
+    - cron: "30 1 * * 0"     # 07:00 IST, Sunday
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sector-radar
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch weekly data and build the site
+        env:
+          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
+          EDINET_KEY: ${{ secrets.EDINET_KEY }}
+          PATENTS_KEY: ${{ secrets.PATENTS_KEY }}
+        run: python radar/run.py universe companies weekly daily build
+      - name: Save caches
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add cache
+          git diff --cached --quiet || git commit -m "Weekly data cache"
+          git pull --rebase
+          git push
+      - name: Publish the website
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
+          force_orphan: true
+      - name: Save today's snapshot
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="snapshots-$(date -u +%Y-%m)"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Snapshots $(date -u +%Y-%m)" --notes "Daily data snapshots for backtests. Created automatically."
+          gh release upload "$TAG" out/snapshot-*.json.gz --clobber

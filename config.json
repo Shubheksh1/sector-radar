@@ -1,0 +1,1578 @@
+{
+ "_readme": "Settings for the Sector Radar data jobs. Edit on GitHub with the pencil icon. Tickers are Yahoo Finance symbols.",
+ "world_proxy": "ACWI",
+ "history_days": 620,
+ "markets": [
+  {
+   "id": "in",
+   "name": "India",
+   "proxy": "INDA",
+   "currency": "INR",
+   "news_query": "\"India\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "vn",
+   "name": "Vietnam",
+   "proxy": "VNM",
+   "currency": "VND",
+   "news_query": "\"Vietnam\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "kr",
+   "name": "South Korea",
+   "proxy": "EWY",
+   "currency": "KRW",
+   "news_query": "\"South Korea\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "tw",
+   "name": "Taiwan",
+   "proxy": "EWT",
+   "currency": "TWD",
+   "news_query": "\"Taiwan\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "us",
+   "name": "United States",
+   "proxy": "SPY",
+   "currency": null,
+   "news_query": "\"United States\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "proxy": "EWJ",
+   "currency": "JPY",
+   "news_query": "\"Japan\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "sa",
+   "name": "Saudi Arabia",
+   "proxy": "KSA",
+   "currency": "SAR",
+   "news_query": "\"Saudi Arabia\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "mx",
+   "name": "Mexico",
+   "proxy": "EWW",
+   "currency": "MXN",
+   "news_query": "\"Mexico\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "ae",
+   "name": "UAE",
+   "proxy": "UAE",
+   "currency": "AED",
+   "news_query": "\"UAE\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "br",
+   "name": "Brazil",
+   "proxy": "EWZ",
+   "currency": "BRL",
+   "news_query": "\"Brazil\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "de",
+   "name": "Germany",
+   "proxy": "EWG",
+   "currency": "EUR",
+   "news_query": "\"Germany\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "uk",
+   "name": "United Kingdom",
+   "proxy": "EWU",
+   "currency": "GBP",
+   "news_query": "\"United Kingdom\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "fr",
+   "name": "France",
+   "proxy": "EWQ",
+   "currency": "EUR",
+   "news_query": "\"France\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "proxy": "EWA",
+   "currency": "AUD",
+   "news_query": "\"Australia\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "ca",
+   "name": "Canada",
+   "proxy": "EWC",
+   "currency": "CAD",
+   "news_query": "\"Canada\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "sg",
+   "name": "Singapore",
+   "proxy": "EWS",
+   "currency": "SGD",
+   "news_query": "\"Singapore\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "id",
+   "name": "Indonesia",
+   "proxy": "EIDO",
+   "currency": "IDR",
+   "news_query": "\"Indonesia\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "za",
+   "name": "South Africa",
+   "proxy": "EZA",
+   "currency": "ZAR",
+   "news_query": "\"South Africa\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "proxy": "EWH",
+   "currency": "HKD",
+   "news_query": "\"Hong Kong\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "cn",
+   "name": "China",
+   "proxy": "MCHI",
+   "currency": "CNY",
+   "news_query": "\"China\" (economy OR stocks OR investment)"
+  },
+  {
+   "id": "tr",
+   "name": "Turkey",
+   "proxy": "TUR",
+   "currency": "TRY",
+   "news_query": "\"Turkey\" (economy OR stocks OR investment)"
+  }
+ ],
+ "universe": {
+  "in": {
+   "suffix": ".NS",
+   "sectors": {
+    "Technology": [
+     "TCS",
+     "INFY",
+     "HCLTECH",
+     "WIPRO",
+     "TECHM",
+     "LTIM",
+     "PERSISTENT",
+     "COFORGE"
+    ],
+    "Financials": [
+     "HDFCBANK",
+     "ICICIBANK",
+     "KOTAKBANK",
+     "AXISBANK",
+     "SBIN",
+     "BAJFINANCE",
+     "BAJAJFINSV",
+     "HDFCLIFE"
+    ],
+    "Health care": [
+     "SUNPHARMA",
+     "DRREDDY",
+     "CIPLA",
+     "LUPIN",
+     "DIVISLAB",
+     "APOLLOHOSP",
+     "MAXHEALTH",
+     "TORNTPHARM"
+    ],
+    "Industrials": [
+     "LT",
+     "SIEMENS",
+     "ABB",
+     "BEL",
+     "HAL",
+     "BHEL",
+     "CGPOWER",
+     "CUMMINSIND"
+    ],
+    "Energy": [
+     "RELIANCE",
+     "ONGC",
+     "BPCL",
+     "IOC",
+     "GAIL",
+     "COALINDIA",
+     "ADANIGREEN",
+     "PETRONET"
+    ],
+    "Materials": [
+     "ULTRACEMCO",
+     "AMBUJACEM",
+     "SHREECEM",
+     "GRASIM",
+     "TATASTEEL",
+     "JSWSTEEL",
+     "HINDALCO",
+     "VEDL"
+    ],
+    "Consumer discretionary": [
+     "MARUTI",
+     "M&M",
+     "BAJAJ-AUTO",
+     "EICHERMOT",
+     "TRENT",
+     "TITAN",
+     "HEROMOTOCO",
+     "TVSMOTOR"
+    ],
+    "Consumer staples": [
+     "HINDUNILVR",
+     "ITC",
+     "NESTLEIND",
+     "BRITANNIA",
+     "DABUR",
+     "MARICO",
+     "TATACONSUM",
+     "GODREJCP"
+    ],
+    "Utilities": [
+     "NTPC",
+     "POWERGRID",
+     "TATAPOWER",
+     "JSWENERGY",
+     "ADANIPOWER",
+     "NHPC",
+     "TORNTPOWER",
+     "ADANIENSOL"
+    ],
+    "Real estate": [
+     "DLF",
+     "GODREJPROP",
+     "OBEROIRLTY",
+     "PRESTIGE",
+     "PHOENIXLTD",
+     "BRIGADE",
+     "LODHA",
+     "SOBHA"
+    ],
+    "Communication": [
+     "BHARTIARTL",
+     "INDUSTOWER",
+     "IDEA",
+     "ZEEL",
+     "SUNTV",
+     "NAZARA",
+     "TATACOMM",
+     "PVRINOX"
+    ]
+   }
+  },
+  "us": {
+   "suffix": "",
+   "sectors": {
+    "Technology": [
+     "AAPL",
+     "MSFT",
+     "NVDA",
+     "AVGO",
+     "ORCL",
+     "CRM",
+     "AMD",
+     "ADBE"
+    ],
+    "Financials": [
+     "JPM",
+     "BAC",
+     "WFC",
+     "GS",
+     "MS",
+     "V",
+     "MA",
+     "BRK-B"
+    ],
+    "Health care": [
+     "LLY",
+     "JNJ",
+     "UNH",
+     "ABBV",
+     "MRK",
+     "TMO",
+     "ABT",
+     "ISRG"
+    ],
+    "Industrials": [
+     "GE",
+     "CAT",
+     "RTX",
+     "HON",
+     "UNP",
+     "DE",
+     "LMT",
+     "BA"
+    ],
+    "Energy": [
+     "XOM",
+     "CVX",
+     "COP",
+     "EOG",
+     "SLB",
+     "PSX",
+     "MPC",
+     "OXY"
+    ],
+    "Materials": [
+     "LIN",
+     "SHW",
+     "APD",
+     "ECL",
+     "FCX",
+     "NEM",
+     "NUE",
+     "DOW"
+    ],
+    "Consumer discretionary": [
+     "AMZN",
+     "TSLA",
+     "HD",
+     "MCD",
+     "LOW",
+     "NKE",
+     "TJX",
+     "BKNG"
+    ],
+    "Consumer staples": [
+     "PG",
+     "KO",
+     "PEP",
+     "COST",
+     "WMT",
+     "PM",
+     "MDLZ",
+     "CL"
+    ],
+    "Utilities": [
+     "NEE",
+     "SO",
+     "DUK",
+     "CEG",
+     "AEP",
+     "SRE",
+     "D",
+     "EXC"
+    ],
+    "Real estate": [
+     "PLD",
+     "AMT",
+     "EQIX",
+     "O",
+     "SPG",
+     "PSA",
+     "WELL",
+     "CCI"
+    ],
+    "Communication": [
+     "GOOGL",
+     "META",
+     "NFLX",
+     "TMUS",
+     "DIS",
+     "VZ",
+     "T",
+     "CMCSA"
+    ]
+   },
+   "sector_etfs": {
+    "Technology": "XLK",
+    "Financials": "XLF",
+    "Health care": "XLV",
+    "Industrials": "XLI",
+    "Energy": "XLE",
+    "Materials": "XLB",
+    "Consumer discretionary": "XLY",
+    "Consumer staples": "XLP",
+    "Utilities": "XLU",
+    "Real estate": "XLRE",
+    "Communication": "XLC"
+   }
+  },
+  "jp": {
+   "suffix": ".T",
+   "sectors": {
+    "Technology": [
+     "8035",
+     "6857",
+     "6861",
+     "6758",
+     "6702",
+     "6701",
+     "6723",
+     "6981"
+    ],
+    "Financials": [
+     "8306",
+     "8316",
+     "8411",
+     "8766",
+     "8604",
+     "8591",
+     "8725",
+     "8630"
+    ],
+    "Health care": [
+     "4568",
+     "4519",
+     "4502",
+     "4503",
+     "4578",
+     "4543",
+     "7741",
+     "7733"
+    ],
+    "Industrials": [
+     "6501",
+     "8058",
+     "8001",
+     "8031",
+     "6367",
+     "6954",
+     "7011",
+     "6301"
+    ],
+    "Energy": [
+     "1605",
+     "5020",
+     "5019",
+     "5021",
+     "1662",
+     "8088"
+    ],
+    "Materials": [
+     "4063",
+     "5401",
+     "5411",
+     "5713",
+     "3407",
+     "3402",
+     "4188",
+     "6988"
+    ],
+    "Consumer discretionary": [
+     "7203",
+     "7267",
+     "6902",
+     "9983",
+     "4661",
+     "7974",
+     "5108",
+     "7269"
+    ],
+    "Consumer staples": [
+     "3382",
+     "4452",
+     "2802",
+     "2914",
+     "2502",
+     "2503",
+     "8267",
+     "8113"
+    ],
+    "Utilities": [
+     "9501",
+     "9502",
+     "9503",
+     "9531",
+     "9532",
+     "9508",
+     "9506",
+     "9513"
+    ],
+    "Real estate": [
+     "8801",
+     "8802",
+     "8830",
+     "1925",
+     "1928",
+     "3231",
+     "3289",
+     "3003"
+    ],
+    "Communication": [
+     "9432",
+     "9433",
+     "9434",
+     "9984",
+     "4324",
+     "9602",
+     "4751",
+     "4689"
+    ]
+   }
+  }
+ },
+ "sector_news_terms": {
+  "Technology": "technology",
+  "Financials": "banks",
+  "Health care": "pharmaceutical",
+  "Industrials": "manufacturing",
+  "Energy": "oil",
+  "Materials": "steel",
+  "Consumer discretionary": "automobile",
+  "Consumer staples": "consumer goods",
+  "Utilities": "electricity",
+  "Real estate": "real estate",
+  "Communication": "telecom"
+ },
+ "policy_events": [
+  {
+   "date": "2026-10-15",
+   "market": "in",
+   "sector": "Industrials",
+   "title": "Example: defence procurement approval (replace with real events)"
+  }
+ ],
+ "themes": [
+  {
+   "date": "2026-11-19",
+   "title": "Japan: foreigners and individuals sold, trust banks and companies bought",
+   "detail": "TSE Prime, week of 9–13 November 2026: foreigners net sold ¥306bn and individuals ¥355bn; trust banks (pension money) bought ¥389bn and business companies (buybacks) ¥283bn.",
+   "src": "Japan Exchange Group, Trading by Type of Investors",
+   "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "October rotation into energy and defensives",
+   "detail": "Global stocks fell 1.6%. Energy (+12.8%), staples (+10.7%), health care (+9.9%) and utilities (+7.9%) led; Korea (-15.6%) and Taiwan (-8.4%) fell most.",
+   "src": "J.P. Morgan Asset Management",
+   "url": "https://am.jpmorgan.com/se/en/asset-management/adv/insights/market-insights/market-updates/monthly-market-review/"
+  },
+  {
+   "date": "2026-10-23",
+   "title": "Largest weekly inflow to Asian equity funds since 2022",
+   "detail": "Global equity funds took in $28.2bn in the week to 21 October; Asia $11.5bn, Europe $9.1bn, US $5.1bn.",
+   "src": "Reuters, LSEG Lipper",
+   "url": "https://money.usnews.com/investing/news/articles/2026-10-23/global-equity-funds-attract-inflows-for-a-fifth-consecutive-week"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Gold falls despite the Iran war",
+   "detail": "Down about 26% from its January record as higher oil, yields and a stronger dollar outweighed safe-haven demand.",
+   "src": "Invezz; Reuters",
+   "url": "https://invezz.com/news/2026/10/21/gold-price-plunges-26-from-record-as-iran-war-turns-safe-haven-appeal-upside-down/"
+  }
+ ],
+ "flow_sources": {
+  "_readme": "Official investor-type and cross-border flow files. Set any to false to skip it.",
+  "jpx_weekly": true,
+  "mof_weekly": true,
+  "nse_fii_dii": true,
+  "nsdl_sector": true
+ },
+ "themes_chains": [
+  {
+   "id": "peptides",
+   "name": "Peptides",
+   "thesis": "Peptide drugs (short chains of amino acids) are behind the GLP-1 obesity wave and a growing pipeline in diabetes, heart, kidney and rare diseases. Demand is pulling on discovery platforms, specialised manufacturing and injection devices.",
+   "driver": {
+    "label": "Peptide drug demand",
+    "spenders": []
+   },
+   "etfs": [],
+   "keywords": [
+    "peptide drug",
+    "peptide therapeutics",
+    "oral peptide",
+    "peptide manufacturing"
+   ],
+   "layers": [
+    {
+     "id": "pdev",
+     "name": "Peptide drug developers",
+     "why": "Own the molecules and the pricing power while patents last.",
+     "news": "\"peptide drug\"",
+     "cos": [
+      "LLY",
+      "NVO",
+      "ZEAL.CO",
+      "VKTX"
+     ]
+    },
+    {
+     "id": "pdisc",
+     "name": "Discovery platforms",
+     "why": "License new peptide candidates to large drug makers; paid in milestones.",
+     "news": "\"peptide discovery\"",
+     "cos": [
+      "4587.T"
+     ]
+    },
+    {
+     "id": "pmfg",
+     "name": "Peptide manufacturing",
+     "why": "Specialised, scarce capacity; long contracts as demand outgrows supply.",
+     "news": "\"peptide manufacturing\"",
+     "cos": [
+      "BANB.SW",
+      "PPGN.SW"
+     ]
+    },
+    {
+     "id": "pdel",
+     "name": "Delivery devices",
+     "why": "Pens and autoinjectors for weekly injections.",
+     "news": "\"autoinjector\"",
+     "cos": [
+      "YPSN.SW",
+      "WST"
+     ]
+    }
+   ],
+   "trials": true
+  },
+  {
+   "id": "ai",
+   "name": "AI infrastructure",
+   "thesis": "Hyperscalers and AI labs are spending record capex on data centres. That money lands first on chips, then on memory, equipment, networking and servers, and later on power, cooling, generation and build-out.",
+   "driver": {
+    "label": "Hyperscaler capex",
+    "spenders": [
+     [
+      "MSFT",
+      "Microsoft"
+     ],
+     [
+      "AMZN",
+      "Amazon"
+     ],
+     [
+      "GOOGL",
+      "Alphabet"
+     ],
+     [
+      "META",
+      "Meta"
+     ],
+     [
+      "ORCL",
+      "Oracle"
+     ]
+    ]
+   },
+   "layers": [
+    {
+     "id": "chips",
+     "name": "AI chips and custom silicon",
+     "why": "First recipient of every capex dollar.",
+     "news": "\"AI chips\" OR \"GPU\"",
+     "cos": [
+      "NVDA",
+      "AMD",
+      "AVGO",
+      "MRVL",
+      "ARM"
+     ]
+    },
+    {
+     "id": "foundry",
+     "name": "Foundry and packaging",
+     "why": "Every advanced chip must be made and packaged; capacity is the bottleneck.",
+     "news": "\"advanced packaging\" OR \"foundry\"",
+     "cos": [
+      "TSM",
+      "2330.TW",
+      "3711.TW"
+     ]
+    },
+    {
+     "id": "memory",
+     "name": "Memory and storage",
+     "why": "AI servers need far more high-bandwidth memory and storage; shortages lift prices.",
+     "news": "\"HBM\" OR \"memory chip\"",
+     "cos": [
+      "MU",
+      "000660.KS",
+      "005930.KS",
+      "SNDK",
+      "WDC",
+      "STX"
+     ]
+    },
+    {
+     "id": "equip",
+     "name": "Chip equipment",
+     "why": "More chip capacity means more tools; orders lead revenue by quarters.",
+     "news": "\"semiconductor equipment\"",
+     "cos": [
+      "ASML",
+      "AMAT",
+      "LRCX",
+      "KLAC",
+      "8035.T",
+      "6857.T",
+      "6146.T",
+      "6920.T"
+     ]
+    },
+    {
+     "id": "network",
+     "name": "Networking and optics",
+     "why": "Clusters of GPUs need fast switches and optical links.",
+     "news": "\"optical\" \"data center\"",
+     "cos": [
+      "ANET",
+      "COHR",
+      "CIEN",
+      "LITE",
+      "5803.T",
+      "5802.T"
+     ]
+    },
+    {
+     "id": "servers",
+     "name": "Servers and assembly",
+     "why": "Chips are built into racks by server makers and contract assemblers.",
+     "news": "\"AI server\"",
+     "cos": [
+      "DELL",
+      "SMCI",
+      "2317.TW",
+      "2382.TW",
+      "3231.TW",
+      "NETWEB.NS"
+     ]
+    },
+    {
+     "id": "power",
+     "name": "Power and grid equipment",
+     "why": "Data centres need transformers, switchgear and grid connections; lead times are long.",
+     "news": "\"transformer\" \"grid\"",
+     "cos": [
+      "GEV",
+      "ETN",
+      "6501.T",
+      "POWERINDIA.NS",
+      "CGPOWER.NS",
+      "ABB.NS",
+      "267260.KS",
+      "298040.KS"
+     ]
+    },
+    {
+     "id": "cooling",
+     "name": "Cooling and thermal",
+     "why": "AI racks run hot; liquid cooling demand rises with each chip generation.",
+     "news": "\"liquid cooling\" \"data center\"",
+     "cos": [
+      "VRT",
+      "TT",
+      "JCI",
+      "2308.TW",
+      "BLUESTARCO.NS"
+     ]
+    },
+    {
+     "id": "generation",
+     "name": "Electricity generation",
+     "why": "New data centres need firm power; utilities and nuclear operators sign long contracts.",
+     "news": "\"data center\" \"power demand\"",
+     "cos": [
+      "CEG",
+      "VST",
+      "TLN",
+      "NEE",
+      "NTPC.NS",
+      "TATAPOWER.NS"
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Data centre operators",
+     "why": "Owners lease capacity to hyperscalers and AI firms.",
+     "news": "\"data center\" lease",
+     "cos": [
+      "EQIX",
+      "DLR",
+      "ANANTRAJ.NS"
+     ]
+    },
+    {
+     "id": "buildout",
+     "name": "Cables and build-out",
+     "why": "Construction, wiring and installation come last in the chain.",
+     "news": "\"data center construction\"",
+     "cos": [
+      "PWR",
+      "POLYCAB.NS",
+      "KEI.NS",
+      "LT.NS"
+     ]
+    }
+   ],
+   "etfs": [
+    "SMH"
+   ],
+   "keywords": [
+    "AI data center",
+    "GPU",
+    "hyperscaler capex"
+   ],
+   "trials": false
+  },
+  {
+   "id": "defence",
+   "name": "Defence re-armament",
+   "thesis": "Governments are raising defence budgets. Orders reach prime contractors first, then electronics and sensors, then munitions and shipyards.",
+   "driver": {
+    "label": "Defence budgets",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "primes",
+     "name": "Prime contractors",
+     "why": "Win the large programmes first.",
+     "news": "\"defence contract\"",
+     "cos": [
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD",
+      "BA.L",
+      "RHM.DE",
+      "LDO.MI",
+      "SAF.PA",
+      "HAL.NS",
+      "7011.T"
+     ]
+    },
+    {
+     "id": "electronics",
+     "name": "Electronics and sensors",
+     "why": "Radars, communications and guidance are a rising share of spending.",
+     "news": "\"radar\" defence",
+     "cos": [
+      "LHX",
+      "HO.PA",
+      "BEL.NS"
+     ]
+    },
+    {
+     "id": "munitions",
+     "name": "Munitions and shipbuilding",
+     "why": "Replenishing stockpiles and fleets follows once budgets are approved.",
+     "news": "\"munitions\" OR \"shipbuilding\"",
+     "cos": [
+      "HII",
+      "MAZDOCK.NS",
+      "BDL.NS",
+      "012450.KS",
+      "064350.KS",
+      "7012.T"
+     ]
+    }
+   ],
+   "etfs": [
+    "ITA"
+   ],
+   "keywords": [
+    "defense procurement",
+    "munitions production",
+    "military drones"
+   ],
+   "trials": false
+  },
+  {
+   "id": "energy_sec",
+   "name": "Energy security",
+   "thesis": "War in the Gulf and supply risk push buyers toward secure oil, gas and LNG supply.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "producers",
+     "name": "Oil and gas producers",
+     "why": "Higher oil and gas prices flow straight to producers’ cash flow.",
+     "news": "\"oil price\"",
+     "cos": [
+      "XOM",
+      "CVX",
+      "COP",
+      "SHEL.L",
+      "TTE.PA",
+      "ONGC.NS",
+      "1605.T",
+      "2222.SR"
+     ]
+    },
+    {
+     "id": "lng",
+     "name": "LNG and pipelines",
+     "why": "Buyers lock in long contracts for secure gas supply.",
+     "news": "\"LNG\"",
+     "cos": [
+      "LNG",
+      "KMI",
+      "WMB",
+      "PETRONET.NS",
+      "GAIL.NS"
+     ]
+    }
+   ],
+   "etfs": [
+    "XLE"
+   ],
+   "keywords": [
+    "LNG supply",
+    "energy security",
+    "oil supply disruption"
+   ],
+   "trials": false
+  },
+  {
+   "id": "nuclear",
+   "name": "Nuclear and uranium",
+   "thesis": "Firm, carbon-free power for data centres and energy security revives nuclear build-out.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "uranium",
+     "name": "Uranium miners and fuel",
+     "why": "New reactors and restarts need fuel years in advance.",
+     "news": "\"uranium\"",
+     "cos": [
+      "CCJ",
+      "UEC",
+      "LEU",
+      "NXE"
+     ]
+    },
+    {
+     "id": "reactors",
+     "name": "Reactor builders and operators",
+     "why": "Utilities and governments order new and small modular reactors.",
+     "news": "\"nuclear reactor\"",
+     "cos": [
+      "BWXT",
+      "CEG",
+      "SMR"
+     ]
+    }
+   ],
+   "etfs": [
+    "URA"
+   ],
+   "keywords": [
+    "small modular reactor",
+    "uranium enrichment"
+   ],
+   "trials": false
+  },
+  {
+   "id": "grid",
+   "name": "Grid and electrification",
+   "thesis": "Power demand from data centres, EVs and industry needs more transmission and generation.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "transmission",
+     "name": "Transmission equipment",
+     "why": "Transformers, cables and switchgear are in short supply.",
+     "news": "\"power grid\"",
+     "cos": [
+      "PWR",
+      "ETN",
+      "6501.T",
+      "POWERINDIA.NS",
+      "267260.KS"
+     ]
+    },
+    {
+     "id": "utilities",
+     "name": "Utilities",
+     "why": "Regulated utilities invest in new capacity and earn returns on it.",
+     "news": "\"utility\" \"electricity demand\"",
+     "cos": [
+      "NEE",
+      "SO",
+      "NTPC.NS",
+      "POWERGRID.NS"
+     ]
+    }
+   ],
+   "etfs": [
+    "GRID"
+   ],
+   "keywords": [
+    "power grid transformer",
+    "transmission line",
+    "grid modernization"
+   ],
+   "trials": false
+  },
+  {
+   "id": "gold",
+   "name": "Gold and precious metals",
+   "thesis": "A store of value when currencies, debt or geopolitics worry investors.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "miners",
+     "name": "Gold miners and royalties",
+     "why": "Miners’ profits move several times faster than the gold price.",
+     "news": "\"gold price\"",
+     "cos": [
+      "NEM",
+      "AEM",
+      "WPM",
+      "FNV",
+      "GFI"
+     ]
+    }
+   ],
+   "etfs": [
+    "GDX"
+   ],
+   "keywords": [
+    "gold reserves",
+    "central bank gold",
+    "gold demand"
+   ],
+   "trials": false
+  },
+  {
+   "id": "metals",
+   "name": "Copper and critical minerals",
+   "thesis": "Electrification, grids and defence need more copper, aluminium and rare earths than mines produce.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "copper",
+     "name": "Copper, aluminium and rare earths",
+     "why": "Supply takes a decade to build; demand is rising now.",
+     "news": "\"copper price\"",
+     "cos": [
+      "FCX",
+      "SCCO",
+      "BHP",
+      "RIO",
+      "HINDALCO.NS",
+      "VEDL.NS",
+      "MP"
+     ]
+    }
+   ],
+   "etfs": [
+    "COPX"
+   ],
+   "keywords": [
+    "copper shortage",
+    "rare earth",
+    "critical minerals"
+   ],
+   "trials": false
+  },
+  {
+   "id": "obesity",
+   "name": "Obesity and metabolic drugs",
+   "thesis": "GLP-1 drugs are creating one of the largest new drug markets.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "glp1",
+     "name": "GLP-1 drug makers",
+     "why": "Demand outruns supply; new pills and indications widen the market.",
+     "news": "\"GLP-1\"",
+     "cos": [
+      "LLY",
+      "NVO",
+      "AMGN",
+      "VKTX"
+     ]
+    }
+   ],
+   "etfs": [],
+   "keywords": [
+    "GLP-1",
+    "semaglutide",
+    "tirzepatide",
+    "obesity drug"
+   ],
+   "parent": "peptides",
+   "trials": true
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersecurity",
+   "thesis": "More attacks, AI-driven threats and state conflict keep security budgets rising.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "security",
+     "name": "Security software",
+     "why": "Spending is defensive and recurring even in slowdowns.",
+     "news": "\"cyberattack\"",
+     "cos": [
+      "CRWD",
+      "PANW",
+      "FTNT",
+      "ZS",
+      "CHKP"
+     ]
+    }
+   ],
+   "etfs": [
+    "CIBR"
+   ],
+   "keywords": [
+    "ransomware",
+    "cybersecurity",
+    "zero trust"
+   ],
+   "trials": false
+  },
+  {
+   "id": "robotics",
+   "name": "Robotics and automation",
+   "thesis": "Labour shortages and reshoring push factories to automate.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "automation",
+     "name": "Robots and factory automation",
+     "why": "Orders follow manufacturing investment.",
+     "news": "\"industrial robots\"",
+     "cos": [
+      "6954.T",
+      "6861.T",
+      "6506.T",
+      "ISRG",
+      "ROK",
+      "TER"
+     ]
+    }
+   ],
+   "etfs": [
+    "BOTZ"
+   ],
+   "keywords": [
+    "industrial robot",
+    "humanoid robot",
+    "factory automation"
+   ],
+   "trials": false
+  },
+  {
+   "id": "shipping",
+   "name": "Shipping and trade routes",
+   "thesis": "Conflict at sea reroutes trade and lifts freight rates.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "carriers",
+     "name": "Container and bulk carriers",
+     "why": "Longer routes absorb ship capacity and raise rates.",
+     "news": "\"freight rates\"",
+     "cos": [
+      "MAERSK-B.CO",
+      "9101.T",
+      "9104.T",
+      "9107.T",
+      "ZIM",
+      "ADANIPORTS.NS"
+     ]
+    }
+   ],
+   "etfs": [],
+   "keywords": [
+    "container freight rates",
+    "Red Sea shipping",
+    "shipbuilding"
+   ],
+   "trials": false
+  },
+  {
+   "id": "india_capex",
+   "name": "India infrastructure and capex",
+   "thesis": "Government and private capex on roads, rail, power and housing.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "builders",
+     "name": "Builders, cement and capital goods",
+     "why": "Order books turn into revenue over two to three years.",
+     "news": "\"India infrastructure\"",
+     "cos": [
+      "LT.NS",
+      "ULTRACEMCO.NS",
+      "BHEL.NS",
+      "RVNL.NS",
+      "KEC.NS",
+      "NCC.NS"
+     ]
+    }
+   ],
+   "etfs": [],
+   "keywords": [
+    "India infrastructure",
+    "India capex",
+    "Indian railways"
+   ],
+   "trials": false
+  },
+  {
+   "id": "japan_reform",
+   "name": "Japan trading houses and reform",
+   "thesis": "Governance reform, buybacks and Berkshire’s stakes re-rate Japan’s trading houses.",
+   "driver": {
+    "label": "Not a single spender",
+    "spenders": []
+   },
+   "layers": [
+    {
+     "id": "traders",
+     "name": "Trading houses",
+     "why": "Diversified resource and consumer businesses returning more cash.",
+     "news": "\"Japan trading houses\"",
+     "cos": [
+      "8058.T",
+      "8031.T",
+      "8001.T",
+      "8053.T",
+      "8002.T"
+     ]
+    }
+   ],
+   "etfs": [],
+   "keywords": [
+    "Japan corporate governance",
+    "Japan buyback",
+    "Japanese trading house"
+   ],
+   "trials": false
+  }
+ ],
+ "capex_guidance": [
+  {
+   "date": "Apr 2026",
+   "text": "Four largest hyperscalers’ 2026 capex plans total about $725bn, up 77% on 2025’s $410bn.",
+   "src": "Financial Times, via Tom’s Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/microsoft-attributed-25-billion-of-its-record-ai-budget-to-memory-chip-costs"
+  },
+  {
+   "date": "Apr 2026",
+   "text": "Microsoft: about $190bn of 2026 capex, of which $25bn reflects higher memory and component prices.",
+   "src": "Tom’s Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/microsoft-attributed-25-billion-of-its-record-ai-budget-to-memory-chip-costs"
+  },
+  {
+   "date": "Jul 2026",
+   "text": "Amazon guided about $220bn of 2026 capex, mostly AI data centres, servers and chips.",
+   "src": "Tech Insider",
+   "url": "https://tech-insider.org/microsoft-meta-google-ai-capex-725-billion-2026/"
+  },
+  {
+   "date": "Oct 2026",
+   "text": "Meta raised its 2026 capex range to $135–145bn on 21 October.",
+   "src": "Tech Insider",
+   "url": "https://tech-insider.org/microsoft-meta-google-ai-capex-725-billion-2026/"
+  },
+  {
+   "date": "Note",
+   "text": "Combined totals differ by outlet ($700–745bn) depending on timing and which costs are counted.",
+   "src": "Tech Insider",
+   "url": "https://tech-insider.org/microsoft-meta-google-ai-capex-725-billion-2026/"
+  }
+ ],
+ "smart_money": {
+  "_readme": "Investors tracked on the Smart money page. Your email (SEC_EMAIL) and the EDINET key go into GitHub secrets, not here. cik is optional; when empty the job looks the name up on EDGAR.",
+  "holdings_per_investor": 40,
+  "global": [
+   {
+    "name": "Norges Bank Investment Management",
+    "edgar": "NORGES BANK",
+    "type": "Sovereign fund",
+    "home": "Norway",
+    "led": "Norway’s oil fund",
+    "cik": ""
+   },
+   {
+    "name": "Public Investment Fund",
+    "edgar": "Public Investment Fund",
+    "type": "Sovereign fund",
+    "home": "Saudi Arabia",
+    "led": "Saudi Arabia’s sovereign fund",
+    "cik": ""
+   },
+   {
+    "name": "GIC",
+    "edgar": "GIC Private Ltd",
+    "type": "Sovereign fund",
+    "home": "Singapore",
+    "led": "Singapore government fund",
+    "cik": ""
+   },
+   {
+    "name": "Temasek Holdings",
+    "edgar": "TEMASEK HOLDINGS",
+    "type": "Sovereign fund",
+    "home": "Singapore",
+    "led": "Singapore state investor",
+    "cik": ""
+   },
+   {
+    "name": "Swiss National Bank",
+    "edgar": "SWISS NATIONAL BANK",
+    "type": "Central bank",
+    "home": "Switzerland",
+    "led": "Central bank reserves",
+    "cik": ""
+   },
+   {
+    "name": "CPP Investments",
+    "edgar": "Canada Pension Plan Investment Board",
+    "type": "Pension fund",
+    "home": "Canada",
+    "led": "Canada Pension Plan",
+    "cik": ""
+   },
+   {
+    "name": "Ontario Teachers’ Pension Plan",
+    "edgar": "ONTARIO TEACHERS PENSION PLAN BOARD",
+    "type": "Pension fund",
+    "home": "Canada",
+    "led": "Teachers’ pension",
+    "cik": ""
+   },
+   {
+    "name": "Berkshire Hathaway",
+    "edgar": "BERKSHIRE HATHAWAY INC",
+    "type": "Conglomerate",
+    "home": "United States",
+    "led": "Warren Buffett, Greg Abel",
+    "cik": "0001067983"
+   },
+   {
+    "name": "Bridgewater Associates",
+    "edgar": "Bridgewater Associates, LP",
+    "type": "Macro fund",
+    "home": "United States",
+    "led": "Founded by Ray Dalio",
+    "cik": ""
+   },
+   {
+    "name": "Soros Fund Management",
+    "edgar": "SOROS FUND MANAGEMENT LLC",
+    "type": "Family office",
+    "home": "United States",
+    "led": "George Soros family",
+    "cik": ""
+   },
+   {
+    "name": "Duquesne Family Office",
+    "edgar": "Duquesne Family Office LLC",
+    "type": "Family office",
+    "home": "United States",
+    "led": "Stanley Druckenmiller",
+    "cik": ""
+   },
+   {
+    "name": "Appaloosa Management",
+    "edgar": "APPALOOSA LP",
+    "type": "Hedge fund",
+    "home": "United States",
+    "led": "David Tepper",
+    "cik": ""
+   },
+   {
+    "name": "Elliott Investment Management",
+    "edgar": "Elliott Investment Management L.P.",
+    "type": "Activist fund",
+    "home": "United States",
+    "led": "Paul Singer",
+    "cik": ""
+   },
+   {
+    "name": "Third Point",
+    "edgar": "Third Point LLC",
+    "type": "Activist fund",
+    "home": "United States",
+    "led": "Dan Loeb",
+    "cik": ""
+   },
+   {
+    "name": "Pershing Square Capital Management",
+    "edgar": "Pershing Square Capital Management, L.P.",
+    "type": "Activist fund",
+    "home": "United States",
+    "led": "Bill Ackman",
+    "cik": ""
+   },
+   {
+    "name": "Baupost Group",
+    "edgar": "BAUPOST GROUP LLC",
+    "type": "Value fund",
+    "home": "United States",
+    "led": "Seth Klarman",
+    "cik": ""
+   },
+   {
+    "name": "Viking Global Investors",
+    "edgar": "VIKING GLOBAL INVESTORS LP",
+    "type": "Hedge fund",
+    "home": "United States",
+    "led": "Ole Andreas Halvorsen",
+    "cik": ""
+   },
+   {
+    "name": "Tiger Global Management",
+    "edgar": "Tiger Global Management LLC",
+    "type": "Growth fund",
+    "home": "United States",
+    "led": "Chase Coleman",
+    "cik": ""
+   },
+   {
+    "name": "Coatue Management",
+    "edgar": "Coatue Management LLC",
+    "type": "Growth fund",
+    "home": "United States",
+    "led": "Philippe Laffont",
+    "cik": ""
+   },
+   {
+    "name": "ARK Investment Management",
+    "edgar": "ARK Investment Management LLC",
+    "type": "Growth fund",
+    "home": "United States",
+    "led": "Cathie Wood",
+    "cik": ""
+   }
+  ],
+  "india_watch": [
+   "LIFE INSURANCE CORPORATION",
+   "SBI MUTUAL FUND",
+   "HDFC MUTUAL FUND",
+   "ICICI PRUDENTIAL",
+   "NIPPON LIFE INDIA",
+   "KOTAK MAHINDRA MUTUAL FUND",
+   "GOVERNMENT OF SINGAPORE",
+   "RADHAKISHAN DAMANI",
+   "ASHISH KACHOLIA",
+   "MUKUL AGRAWAL"
+  ]
+ },
+ "_themes_note": "Themes overlap on purpose (e.g. CEG is in AI, Nuclear and Grid). Each theme's money share is calculated on its own.",
+ "order_books": {
+  "_readme": "Order books from results presentations, in the company's reporting currency, keyed by Yahoo symbol.",
+  "EXAMPLE.NS": {
+   "value": 0,
+   "revenue": 0,
+   "asOf": "2026-09-30",
+   "source": "Q2 results presentation"
+  }
+ },
+ "news": {
+  "_readme": "News sources. GDELT allows one request every 5 seconds, so news adds time to each run.",
+  "gdelt_feeds": true,
+  "company_rss": true,
+  "company_rss_top": 25,
+  "sector_feed_markets": [
+   "us",
+   "in",
+   "jp"
+  ]
+ },
+ "watch": [
+  {
+   "id": "w-oralpep",
+   "name": "Oral peptide pills",
+   "parent": "peptides",
+   "keywords": [
+    "oral GLP-1",
+    "oral peptide",
+    "orforglipron"
+   ],
+   "note": "Pills could widen the market beyond injections.",
+   "trials": true
+  },
+  {
+   "id": "w-ssb",
+   "name": "Solid-state batteries",
+   "parent": null,
+   "keywords": [
+    "solid-state battery"
+   ],
+   "note": "Safer, denser EV and grid batteries; pilot lines now.",
+   "trials": false
+  },
+  {
+   "id": "w-quantum",
+   "name": "Quantum computing",
+   "parent": null,
+   "keywords": [
+    "quantum computing",
+    "qubit"
+   ],
+   "note": "Early commercial machines; mostly research spend today.",
+   "trials": false
+  },
+  {
+   "id": "w-smr",
+   "name": "Small modular reactors",
+   "parent": "nuclear",
+   "keywords": [
+    "small modular reactor",
+    "SMR"
+   ],
+   "note": "Factory-built reactors for data centres and grids.",
+   "trials": false
+  },
+  {
+   "id": "w-humanoid",
+   "name": "Humanoid robots",
+   "parent": "robotics",
+   "keywords": [
+    "humanoid robot"
+   ],
+   "note": "Prototype to pilot deployments in factories.",
+   "trials": false
+  }
+ ],
+ "universe_size": {
+  "_readme": "How many of the largest companies to track per market. More companies = bigger data file and longer weekly runs.",
+  "us": 150,
+  "in": 150,
+  "jp": 120,
+  "default": 30
+ },
+ "exclude": [],
+ "_exclude_readme": "Tickers never to track or suggest, e.g. your employer's stock and its group companies. Use Yahoo symbols, e.g. ABC.NS for an NSE listing."
+}
